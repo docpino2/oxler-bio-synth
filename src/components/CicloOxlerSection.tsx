@@ -62,12 +62,32 @@ const CicloOxlerSection = () => {
         </motion.div>
 
         <motion.div initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.7 }} className="mb-16 relative">
-          <div className="relative overflow-hidden border border-border bg-card/50 p-3 md:p-4 max-w-2xl mx-auto">
-            <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-primary" />
-            <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-secondary" />
-            <img src={cicloOxlerDiagram} alt={t("ciclo.diagramAlt")} className="w-full h-auto rounded-sm" />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+            <div>
+              <div className="relative overflow-hidden border border-border bg-card/50 p-3 md:p-4">
+                <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-primary" />
+                <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-secondary" />
+                <img src={cicloOxlerDiagram} alt={t("ciclo.diagramAlt")} className="w-full aspect-video object-contain rounded-sm" />
+              </div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground text-center mt-3">{t("ciclo.diagramCaption")}</p>
+            </div>
+
+            <div>
+              <div className="relative overflow-hidden border border-border bg-card/50 p-3 md:p-4">
+                <div className="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-secondary" />
+                <div className="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-primary" />
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/ZySR8lRK2Po?rel=0"
+                  title="Ciclo OxLER"
+                  className="w-full aspect-video rounded-sm"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              </div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground text-center mt-3">CICLO OXLER</p>
+            </div>
           </div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground text-center mt-3">{t("ciclo.diagramCaption")}</p>
         </motion.div>
 
         <div className="relative">
