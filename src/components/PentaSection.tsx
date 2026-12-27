@@ -1,89 +1,101 @@
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { ShieldCheck, HeartPulse, ClipboardCheck, Microscope, FileSignature, ChevronDown } from "lucide-react";
+import SectionHeader from "./SectionHeader";
 import logoPenta from "@/assets/logo-penta.png";
 
-const PentaCard = ({ pillar, t }: { pillar: { icon: any; number: string; title: string; subtitle: string; description: string; points: string[]; color: "primary" | "secondary" }; index: number; t: any }) => {
-  const [expanded, setExpanded] = useState(false);
+interface Axis {
+  title: string;
+  def: string;
+  deliverable: string;
+}
 
-  return (
-    <div className={`group relative border-2 border-border bg-card p-5 hover:border-${pillar.color} transition-all duration-300 ${expanded ? "z-50" : "z-10"}`}>
-      <div className={`absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-${pillar.color}`} />
-      <div className={`absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-${pillar.color}`} />
+interface Layer {
+  name: string;
+  kind: string;
+  desc: string;
+}
 
-      <div className="flex items-center gap-3 mb-3">
-        <div className={`inline-flex p-2 bg-${pillar.color}/10`}>
-          <pillar.icon className={`w-4 h-4 text-${pillar.color}`} />
-        </div>
-        <span className={`font-mono text-xs font-bold text-${pillar.color}`}>{pillar.number}</span>
-      </div>
-
-      <h3 className="text-sm font-bold mb-1 text-foreground leading-tight">{pillar.title}</h3>
-      <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-muted-foreground block mb-2">{pillar.subtitle}</span>
-      <p className="text-[11px] text-muted-foreground leading-relaxed mb-2">{pillar.description}</p>
-
-      <button onClick={() => setExpanded(!expanded)} className={`flex items-center gap-1 text-[10px] font-mono uppercase tracking-wider text-${pillar.color} hover:opacity-80 transition-opacity`}>
-        {t("penta.keyPoints")}
-        <ChevronDown className={`w-3 h-3 transition-transform duration-200 ${expanded ? "rotate-180" : ""}`} />
-      </button>
-
-      <AnimatePresence>
-        {expanded && (
-          <motion.ul initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden mt-2 space-y-1.5">
-            {pillar.points.map((point, i) => (
-              <li key={i} className="text-[10px] text-muted-foreground leading-relaxed pl-3 border-l border-border">{point}</li>
-            ))}
-          </motion.ul>
-        )}
-      </AnimatePresence>
-
-      <div className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none bg-${pillar.color}/5`} />
-    </div>
-  );
-};
+// Pentagon vertices on a 100x100 canvas, first axis at the top.
+const nodes = [0, 1, 2, 3, 4].map((i) => {
+  const angle = ((-90 + 72 * i) * Math.PI) / 180;
+  return { x: 50 + 36 * Math.cos(angle), y: 50 + 36 * Math.sin(angle) };
+});
 
 const PentaSection = () => {
   const { t } = useTranslation();
-
-  const pillars = [
-    { icon: ShieldCheck, number: "01", title: t("penta.p1Title"), subtitle: t("penta.p1Subtitle"), description: t("penta.p1Desc"), points: [t("penta.p1Point1"), t("penta.p1Point2"), t("penta.p1Point3")], color: "primary" as const },
-    { icon: HeartPulse, number: "02", title: t("penta.p2Title"), subtitle: t("penta.p2Subtitle"), description: t("penta.p2Desc"), points: [t("penta.p2Point1"), t("penta.p2Point2"), t("penta.p2Point3")], color: "secondary" as const },
-    { icon: ClipboardCheck, number: "03", title: t("penta.p3Title"), subtitle: t("penta.p3Subtitle"), description: t("penta.p3Desc"), points: [t("penta.p3Point1"), t("penta.p3Point2"), t("penta.p3Point3")], color: "primary" as const },
-    { icon: Microscope, number: "04", title: t("penta.p4Title"), subtitle: t("penta.p4Subtitle"), description: t("penta.p4Desc"), points: [t("penta.p4Point1"), t("penta.p4Point2"), t("penta.p4Point3")], color: "secondary" as const },
-    { icon: FileSignature, number: "05", title: t("penta.p5Title"), subtitle: t("penta.p5Subtitle"), description: t("penta.p5Desc"), points: [t("penta.p5Point1"), t("penta.p5Point2"), t("penta.p5Point3")], color: "primary" as const },
-  ];
+  const axes = t("penta.axes", { returnObjects: true }) as Axis[];
+  const layers = t("penta.layers", { returnObjects: true }) as Layer[];
 
   return (
-    <section id="ecosistema" className="relative py-32 overflow-hidden">
-      <div className="absolute inset-0 grid-pattern opacity-10" />
+    <section id="penta" className="section-dark py-20 md:py-28">
+      <span id="ecosistema" data-anchor aria-hidden="true" />
+      <div className="container">
+        <SectionHeader
+          eyebrow={t("penta.tag")}
+          title={<>{t("penta.title1")} <span className="accent-serif text-primary">{t("penta.titleAccent")}</span></>}
+          lead={t("penta.lead")}
+        />
 
-      <div className="container relative z-10 px-6">
-        <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }} className="mb-20">
-          <span className="font-mono text-xs uppercase tracking-[0.3em] text-neon-cyan block mb-4">{t("penta.tag")}</span>
-          <div className="flex items-center gap-4 mb-6">
-            <h2 className="text-4xl md:text-6xl font-bold">
-              {t("penta.title")} <span className="text-gradient-bio">{t("penta.titleHighlight")}</span>
-            </h2>
-            <img src={logoPenta} alt="Logo Penta" className="h-16 md:h-20 w-auto" />
+        <div className="mt-14 grid gap-12 lg:grid-cols-12 lg:gap-10">
+          {/* Map: decorative duplicate of the list beside it */}
+          <div className="hidden md:block lg:col-span-5" aria-hidden="true">
+            <div className="relative mx-auto aspect-square w-full max-w-[460px] lg:sticky lg:top-24">
+              <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full">
+                <circle cx="50" cy="50" r="47" fill="none" stroke="hsl(var(--secondary))" strokeWidth="0.3" strokeDasharray="1 1.6" />
+                <polygon points={nodes.map((n) => `${n.x},${n.y}`).join(" ")} fill="none" stroke="hsl(var(--border))" strokeWidth="0.4" />
+                {nodes.map((n, i) => (
+                  <line key={i} x1="50" y1="50" x2={n.x} y2={n.y} stroke="hsl(var(--border))" strokeWidth="0.4" />
+                ))}
+              </svg>
+              <img src={logoPenta} alt="" className="absolute left-1/2 top-1/2 w-[50%] -translate-x-1/2 -translate-y-1/2" />
+              {nodes.map((n, i) => (
+                <div key={i} className="absolute flex w-28 -translate-x-1/2 -translate-y-1/2 flex-col items-center text-center" style={{ left: `${n.x}%`, top: `${n.y}%` }}>
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full border border-primary bg-background font-mono text-xs text-primary">
+                    0{i + 1}
+                  </span>
+                  <span className="mt-1.5 bg-background px-1 text-[11px] font-medium leading-tight text-foreground">{axes[i]?.title}</span>
+                </div>
+              ))}
+            </div>
+            <p className="mx-auto mt-6 max-w-[460px] text-center font-mono text-[11px] uppercase tracking-[0.18em] text-secondary">
+              {t("penta.transversal1")} · {t("penta.transversal2")}
+            </p>
           </div>
-          <div className="glow-line max-w-xs mb-6" />
-          <p className="text-muted-foreground text-lg max-w-2xl">{t("penta.description")}</p>
-        </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {pillars.map((pillar, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              className={index === 3 ? "lg:col-start-1 lg:col-end-2 lg:justify-self-center lg:w-full lg:max-w-sm" : index === 4 ? "md:col-span-2 lg:col-span-1 lg:col-start-2 lg:col-end-3 lg:justify-self-center lg:w-full lg:max-w-sm" : ""}
-            >
-              <PentaCard pillar={pillar} index={index} t={t} />
-            </motion.div>
-          ))}
+          <ol className="border-t border-border lg:col-span-7">
+            {axes.map((axis, i) => (
+              <li key={axis.title} className="grid gap-2 border-b border-border py-6 sm:grid-cols-[3rem_1fr]">
+                <span className="font-mono text-sm text-primary">0{i + 1}</span>
+                <div>
+                  <h3 className="text-xl">{axis.title}</h3>
+                  <p className="mt-2 leading-relaxed text-muted-foreground">{axis.def}</p>
+                  <p className="mt-3 text-sm text-foreground">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-secondary">{t("penta.deliverableLabel")}</span>{" "}
+                    {axis.deliverable}
+                  </p>
+                </div>
+              </li>
+            ))}
+            <li className="py-6">
+              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-secondary">{t("penta.transversalTitle")}</p>
+              <p className="mt-2 leading-relaxed text-muted-foreground">{t("penta.transversalText")}</p>
+            </li>
+          </ol>
+        </div>
+
+        <div className="mt-16 border-t border-border pt-12">
+          <h3 className="text-2xl md:text-3xl">{t("penta.layersTitle")}</h3>
+          <dl className="mt-8 grid gap-8 md:grid-cols-3">
+            {layers.map((layer) => (
+              <div key={layer.name} className="border-l-2 border-primary pl-5">
+                <dt>
+                  <span className="block text-xl font-semibold">{layer.name}</span>
+                  <span className="mt-1 block font-mono text-[11px] uppercase tracking-[0.18em] text-secondary">{layer.kind}</span>
+                </dt>
+                <dd className="mt-3 text-sm leading-relaxed text-muted-foreground">{layer.desc}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-muted-foreground">{t("penta.note")}</p>
         </div>
       </div>
     </section>

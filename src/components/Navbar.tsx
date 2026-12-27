@@ -1,93 +1,81 @@
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { Menu, X } from "lucide-react";
 import oxlerLogo from "@/assets/oxler-logo.png";
 import LanguageSelector from "./LanguageSelector";
+import { whatsappUrl } from "@/lib/contact";
 
 const Navbar = () => {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
 
   const navItems = [
-    { label: t("nav.ciclo"), href: "#ciclo" },
-    { label: t("nav.ecosistema"), href: "#ecosistema" },
-    { label: t("nav.agentes"), href: "#agentes-ia" },
-    { label: t("nav.oxlearning"), href: "#servicios" },
-    { label: t("nav.equipo"), href: "#equipo" },
-    { label: t("nav.aliados"), href: "#aliados" },
     { label: t("nav.soluciones"), href: "#soluciones" },
+    { label: t("nav.penta"), href: "#penta" },
+    { label: t("nav.impacto"), href: "#impacto" },
+    { label: t("nav.equipo"), href: "#equipo" },
     { label: t("nav.contacto"), href: "#contacto" },
   ];
 
-  return (
-    <motion.nav
-      initial={{ y: -20, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.6 }}
-      className="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl"
-    >
-      <div className="container flex h-16 items-center justify-between">
-        <div className="flex items-center gap-2">
-          <img src={oxlerLogo} alt="OxLER" className="h-12 w-auto" />
-        </div>
+  const ctaHref = whatsappUrl(t("contact.whatsappMessage"));
 
-        {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-8">
+  return (
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/95 backdrop-blur">
+      <div className="container flex h-16 items-center justify-between gap-4">
+        <a href="#inicio" className="flex min-w-0 items-center gap-3" aria-label="OxLER">
+          <img src={oxlerLogo} alt="OxLER" className="h-8 w-auto shrink-0" />
+          <span className="hidden border-l border-border pl-3 text-xs font-medium leading-tight text-muted-foreground sm:block">
+            {t("nav.tagline")}
+          </span>
+        </a>
+
+        <nav className="hidden items-center gap-7 lg:flex" aria-label={t("nav.aria")}>
           {navItems.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className="text-sm font-mono uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors"
-            >
+            <a key={item.href} href={item.href} className="text-sm font-medium text-foreground/80 transition-colors hover:text-primary">
               {item.label}
             </a>
           ))}
-          <LanguageSelector />
-        </div>
+        </nav>
 
-        {/* Mobile controls */}
-        <div className="flex md:hidden items-center gap-3">
+        <div className="flex items-center gap-3">
           <LanguageSelector />
+          <a href={ctaHref} target="_blank" rel="noopener noreferrer" className="btn-primary hidden !min-h-[40px] !px-4 !py-2 sm:inline-flex">
+            {t("nav.cta")}
+          </a>
           <button
+            type="button"
             onClick={() => setOpen(!open)}
-            className="p-2 text-muted-foreground hover:text-primary transition-colors"
-            aria-label="Toggle menu"
+            className="-mr-2 flex h-11 w-11 items-center justify-center text-foreground lg:hidden"
+            aria-label={t("nav.menu")}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
           >
-            {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
       </div>
 
-      {/* Mobile drawer */}
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.3, ease: "easeInOut" }}
-            className="md:hidden overflow-hidden border-t border-border bg-background/95 backdrop-blur-xl"
-          >
-            <div className="container py-4 flex flex-col gap-1">
-              {navItems.map((item, i) => (
-                <motion.a
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setOpen(false)}
-                  initial={{ x: -20, opacity: 0 }}
-                  animate={{ x: 0, opacity: 1 }}
-                  transition={{ delay: i * 0.04 }}
-                  className="py-3 px-4 rounded-md text-sm font-mono uppercase tracking-widest text-muted-foreground hover:text-primary hover:bg-muted/50 transition-colors"
-                >
-                  {item.label}
-                </motion.a>
-              ))}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </motion.nav>
+      {open && (
+        <nav id="mobile-menu" className="border-t border-border bg-background lg:hidden" aria-label={t("nav.aria")}>
+          <div className="container flex flex-col py-3">
+            <p className="py-2 text-xs font-medium text-muted-foreground sm:hidden">{t("nav.tagline")}</p>
+            {navItems.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className="border-b border-border py-4 text-base font-medium text-foreground last:border-b-0"
+              >
+                {item.label}
+              </a>
+            ))}
+            <a href={ctaHref} target="_blank" rel="noopener noreferrer" className="btn-primary mt-4 sm:hidden">
+              {t("nav.cta")}
+            </a>
+          </div>
+        </nav>
+      )}
+    </header>
   );
 };
 

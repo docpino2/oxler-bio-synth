@@ -1,73 +1,103 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+  /* Light editorial surface (default): ivory paper, ink navy text */
   :root {
-    --background: 240 10% 4%;
-    --foreground: 0 0% 96%;
+    --background: 40 33% 97%;
+    --foreground: 216 38% 11%;
 
-    --card: 240 8% 8%;
-    --card-foreground: 0 0% 96%;
+    --card: 0 0% 100%;
+    --card-foreground: 216 38% 11%;
 
-    --popover: 240 8% 8%;
-    --popover-foreground: 0 0% 96%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 38% 11%;
 
-    --primary: 325 80% 55%;
+    --primary: 325 78% 42%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 185 80% 50%;
-    --secondary-foreground: 240 10% 4%;
+    --secondary: 189 90% 25%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 240 6% 14%;
-    --muted-foreground: 240 5% 55%;
+    --muted: 40 22% 92%;
+    --muted-foreground: 216 14% 36%;
 
-    --accent: 185 80% 50%;
-    --accent-foreground: 240 10% 4%;
+    --accent: 40 22% 92%;
+    --accent-foreground: 216 38% 11%;
 
-    --destructive: 0 84% 60%;
+    --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 240 6% 18%;
-    --input: 240 6% 18%;
-    --ring: 325 80% 55%;
+    --border: 38 16% 84%;
+    --input: 38 16% 84%;
+    --ring: 325 78% 42%;
 
     --radius: 0.25rem;
 
-    --sidebar-background: 240 8% 6%;
-    --sidebar-foreground: 0 0% 96%;
-    --sidebar-primary: 325 80% 55%;
+    --sidebar-background: 40 33% 97%;
+    --sidebar-foreground: 216 38% 11%;
+    --sidebar-primary: 325 78% 42%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 6% 14%;
-    --sidebar-accent-foreground: 0 0% 96%;
-    --sidebar-border: 240 6% 18%;
-    --sidebar-ring: 325 80% 55%;
+    --sidebar-accent: 40 22% 92%;
+    --sidebar-accent-foreground: 216 38% 11%;
+    --sidebar-border: 38 16% 84%;
+    --sidebar-ring: 325 78% 42%;
 
-    /* Custom OxLER tokens */
-    --neon-magenta: 325 80% 55%;
-    --neon-cyan: 185 80% 50%;
-    --surgical-white: 0 0% 96%;
-    --deep-black: 240 10% 4%;
-    --grid-line: 240 6% 12%;
-    
-    --gradient-bio: linear-gradient(135deg, hsl(325 80% 55%), hsl(185 80% 50%));
-    --gradient-bio-subtle: linear-gradient(135deg, hsl(325 80% 55% / 0.15), hsl(185 80% 50% / 0.15));
-    --gradient-dark: linear-gradient(180deg, hsl(240 10% 4%), hsl(240 8% 8%));
-    
-    --shadow-neon-magenta: 0 0 30px hsl(325 80% 55% / 0.3);
-    --shadow-neon-cyan: 0 0 30px hsl(185 80% 50% / 0.3);
-    --shadow-brutal: 4px 4px 0px hsl(325 80% 55%);
+    --neon-magenta: 325 78% 42%;
+    --neon-cyan: 189 90% 25%;
+    --surgical-white: 40 33% 97%;
 
     --font-display: 'Space Grotesk', sans-serif;
     --font-mono: 'JetBrains Mono', monospace;
+    --font-serif: 'Instrument Serif', Georgia, serif;
   }
-}
 
-@layer base {
+  /* Dark graphite / deep blue surface for hero and selected sections */
+  .section-dark {
+    --background: 216 40% 9%;
+    --foreground: 40 30% 96%;
+
+    --card: 216 36% 13%;
+    --card-foreground: 40 30% 96%;
+
+    --primary: 325 85% 66%;
+    --primary-foreground: 216 40% 9%;
+
+    --secondary: 186 70% 60%;
+    --secondary-foreground: 216 40% 9%;
+
+    --muted: 216 30% 16%;
+    --muted-foreground: 216 16% 72%;
+
+    --accent: 216 30% 16%;
+    --accent-foreground: 40 30% 96%;
+
+    --border: 216 24% 22%;
+    --input: 216 24% 22%;
+    --ring: 325 85% 66%;
+
+    --neon-magenta: 325 85% 66%;
+    --neon-cyan: 186 70% 60%;
+
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+
   * {
     @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 
   body {
@@ -77,65 +107,50 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
-    font-weight: 700;
-    letter-spacing: -0.02em;
+    font-weight: 600;
+    letter-spacing: -0.025em;
   }
 
   code, pre, .font-mono {
     font-family: var(--font-mono);
   }
+
+  section[id], [data-anchor] {
+    scroll-margin-top: 5rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 3px;
+  }
 }
 
-@layer utilities {
-  .text-gradient-bio {
-    background: var(--gradient-bio);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+@layer components {
+  .eyebrow {
+    @apply inline-flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground;
   }
 
-  .bg-gradient-bio {
-    background: var(--gradient-bio);
+  .eyebrow::before {
+    content: "";
+    @apply block h-px w-8 bg-primary;
   }
 
-  .bg-gradient-bio-subtle {
-    background: var(--gradient-bio-subtle);
+  .accent-serif {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
   }
 
-  .border-gradient-bio {
-    border-image: var(--gradient-bio) 1;
+  .btn-primary {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90;
   }
 
-  .shadow-neon-magenta {
-    box-shadow: var(--shadow-neon-magenta);
+  .btn-outline {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-foreground/40 px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-foreground hover:bg-foreground/5;
   }
 
-  .shadow-neon-cyan {
-    box-shadow: var(--shadow-neon-cyan);
-  }
-
-  .shadow-brutal {
-    box-shadow: var(--shadow-brutal);
-  }
-
-  .grid-pattern {
-    background-image: 
-      linear-gradient(hsl(var(--grid-line)) 1px, transparent 1px),
-      linear-gradient(90deg, hsl(var(--grid-line)) 1px, transparent 1px);
-    background-size: 60px 60px;
-  }
-
-  .glow-line {
-    height: 1px;
-    background: var(--gradient-bio);
-    box-shadow: 0 0 8px hsl(325 80% 55% / 0.5), 0 0 20px hsl(185 80% 50% / 0.3);
-  }
-
-  .brutalist-border {
-    border: 2px solid hsl(var(--foreground));
-  }
-
-  .brutalist-border-accent {
-    border: 2px solid hsl(var(--primary));
+  .link-inline {
+    @apply inline-flex items-center gap-1.5 text-sm font-semibold text-primary underline-offset-4 hover:underline;
   }
 }
