@@ -2,7 +2,7 @@ import { describe, it, expect } from "vitest";
 import es from "@/i18n/locales/es.json";
 import en from "@/i18n/locales/en.json";
 import pt from "@/i18n/locales/pt.json";
-import { CONTACT } from "@/lib/contact";
+import { CONTACT, whatsappUrl } from "@/lib/contact";
 
 const locales = { es, en, pt };
 
@@ -79,5 +79,16 @@ describe("landing content rules", () => {
     expect(CONTACT.academy).toBe("https://www.oxlearning.com.co/");
     expect(CONTACT.educationHub).toBe("https://oxlearninghub.live/");
     expect(new URL(CONTACT.educationHub).pathname).toBe("/");
+  });
+
+  it("uses the official phone for visible contact, calls and WhatsApp", () => {
+    expect(CONTACT.phoneDisplay).toBe("+57 310 329 1325");
+    expect(CONTACT.phoneHref).toBe("tel:+573103291325");
+    expect(CONTACT.whatsappNumber).toBe("573103291325");
+    for (const locale of Object.values(locales)) {
+      const url = new URL(whatsappUrl(locale.contact.whatsappMessage));
+      expect(url.origin + url.pathname).toBe("https://wa.me/573103291325");
+      expect(url.searchParams.get("text")).toBe(locale.contact.whatsappMessage);
+    }
   });
 });

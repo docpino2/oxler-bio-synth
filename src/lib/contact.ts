@@ -1,9 +1,9 @@
 export const CONTACT = {
   email: "gerencia@oxler.me",
   mediaEmail: "media@oxler.me",
-  phoneDisplay: "+57 310 861 6076",
-  phoneHref: "tel:+573108616076",
-  whatsappNumber: "573108616076",
+  phoneDisplay: "+57 310 329 1325",
+  phoneHref: "tel:+573103291325",
+  whatsappNumber: "573103291325",
   nit: "NIT 901.600.934-7",
   site: "https://oxler.ai/",
   academy: "https://www.oxlearning.com.co/",
