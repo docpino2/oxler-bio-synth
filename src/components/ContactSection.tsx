@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { Mail, MessageCircle, Phone } from "lucide-react";
+import { Download, Mail, MessageCircle, Phone } from "lucide-react";
 import { CONTACT, whatsappUrl } from "@/lib/contact";
 import SectionHeader from "./SectionHeader";
 
@@ -39,6 +39,17 @@ const ContactSection = () => {
             </li>
           ))}
         </ul>
+        <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-1 text-muted-foreground">
+          <a
+            href="/portafolio-oxler-2027.pdf"
+            download="portafolio-oxler-2027.pdf"
+            className="link-inline"
+            aria-label={t("solutions.portfolioAria")}
+          >
+            <Download className="h-4 w-4 shrink-0" aria-hidden="true" /> {t("solutions.portfolioCta")}
+          </a>
+          <span className="font-mono text-xs">({t("solutions.portfolioMeta")})</span>
+        </div>
       </div>
       <div className="container mt-14 grid gap-12 border-t border-border pt-12 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-7">

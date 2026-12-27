@@ -1,4 +1,7 @@
 import { describe, it, expect } from "vitest";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import es from "@/i18n/locales/es.json";
 import en from "@/i18n/locales/en.json";
 import pt from "@/i18n/locales/pt.json";
@@ -100,6 +103,19 @@ describe("landing content rules", () => {
       const url = new URL(whatsappUrl(locale.contact.whatsappMessage));
       expect(url.origin + url.pathname).toBe("https://wa.me/573103291325");
       expect(url.searchParams.get("text")).toBe(locale.contact.whatsappMessage);
+    }
+  });
+
+  it("serves the exact approved 2027 portfolio PDF and localized Spanish-PDF labels", () => {
+    const pdfBytes = readFileSync(resolve(process.cwd(), "public/portafolio-oxler-2027.pdf"));
+    expect(pdfBytes.byteLength).toBe(3_995_462);
+    expect(createHash("sha256").update(pdfBytes).digest("hex")).toBe(
+      "46637bb1e76c1298c7cbe8f8d5ca4792af65b5c89ff40ba47c9f3661787b2724"
+    );
+    for (const locale of Object.values(locales)) {
+      expect(locale.solutions.portfolioCta.length).toBeGreaterThan(0);
+      expect(locale.solutions.portfolioMeta).toMatch(/PDF/i);
+      expect(locale.solutions.portfolioAria).toMatch(/PDF/i);
     }
   });
 });

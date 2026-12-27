@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Download } from "lucide-react";
 import SectionHeader from "./SectionHeader";
 import oncoagentLogo from "@/assets/oncoagente-logo.png.asset.json";
 import pegaxusLogo from "@/assets/pegaxus-logo.png.asset.json";
@@ -33,6 +33,18 @@ const SolutionsSection = () => {
           title={<>{t("solutions.title1")} <span className="accent-serif">{t("solutions.titleAccent")}</span></>}
           lead={t("solutions.lead")}
         />
+
+        <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <a
+            href="/portafolio-oxler-2027.pdf"
+            download="portafolio-oxler-2027.pdf"
+            className="btn-outline"
+            aria-label={t("solutions.portfolioAria")}
+          >
+            <Download className="h-4 w-4 shrink-0" aria-hidden="true" /> {t("solutions.portfolioCta")}
+          </a>
+          <span className="font-mono text-xs text-muted-foreground">{t("solutions.portfolioMeta")}</span>
+        </div>
 
         <ol className="mt-14 border-t border-foreground">
           {lines.map((line, i) => (
