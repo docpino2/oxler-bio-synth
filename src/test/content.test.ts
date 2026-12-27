@@ -26,19 +26,44 @@ describe("landing content rules", () => {
   });
 
   for (const [lang, locale] of Object.entries(locales)) {
-    it(`${lang}: the three non-quantified cases report no figures`, () => {
+    it(`${lang}: cases 2–4 describe qualitative value without invented figures`, () => {
       const cases = locale.impact.cases;
       expect(cases).toHaveLength(4);
       for (const c of cases.slice(1)) {
-        expect(c.cited).toBe(false);
-        expect(c.indicators).toHaveLength(3);
+        expect(c.metric).toBe("");
+        expect(c.result.length).toBeGreaterThan(0);
         expect(JSON.stringify(c)).not.toMatch(/\d|%/);
       }
     });
 
+    it(`${lang}: CEO's 12% belongs only to the private insurance case, not ASCO`, () => {
+      const first = locale.impact.cases[0];
+      expect(first.metric).toBe("12%");
+      expect(first.place).toMatch(/Col[oô]mbia/);
+      expect(first.place).toContain("Per");
+      expect(first.metricContext).toMatch(/experien|experiên/i);
+      expect(JSON.stringify(first)).not.toMatch(/ASCO|JCO|USD|e13783/);
+      expect(JSON.stringify(locale.hero)).not.toContain("12%");
+      expect(JSON.stringify(locale.evidence)).not.toContain("12%");
+      expect(JSON.stringify(locale.impact.scienceText)).not.toContain("12%");
+    });
+
+    it(`${lang}: impact avoids internal editorial uncertainty language`, () => {
+      expect(JSON.stringify(locale.impact)).not.toMatch(/sin cifras|sin verificar|en evaluación|hoy podemos|contables auditados|no figures|under evaluation|show today|audited accounting|sem números|em avaliação|hoje podemos|contábeis auditados|indicadores de evaluaci|evaluation indicators|indicadores de avalia/i);
+    });
+
+    it(`${lang}: OxLEARNING has three learning entries and exclusive OxTutor support`, () => {
+      expect(locale.learning.entries).toHaveLength(3);
+      expect(locale.learning.entries[2].desc).toMatch(/OxTutor/);
+      expect(locale.learning.entries[2].desc).toMatch(/exclusiv/i);
+      expect(locale.solutions.lines).toHaveLength(4);
+      expect(locale.solutions.lines[2].title).toBe("OxLEARNING");
+    });
+
     it(`${lang}: impact cases name no client or collaborating organization`, () => {
       const text = JSON.stringify(locale.impact).toLowerCase();
-      for (const name of organizationNames) expect(text).not.toContain(name);
+      // Match the start of an organization name, not a suffix in words such as “grandes”.
+      for (const name of organizationNames) expect(text).not.toMatch(new RegExp(`(^|[^\\p{L}])${name}`, "u"));
     });
 
     it(`${lang}: the two estimated figures are shown separately, never combined`, () => {

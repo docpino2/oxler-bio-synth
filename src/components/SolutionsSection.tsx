@@ -1,7 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { ArrowUpRight } from "lucide-react";
 import SectionHeader from "./SectionHeader";
-import { CONTACT } from "@/lib/contact";
 import oncoagentLogo from "@/assets/oncoagente-logo.png.asset.json";
 import pegaxusLogo from "@/assets/pegaxus-logo.png.asset.json";
 import oxliticaLogo from "@/assets/oxlitica-logo.png.asset.json";
@@ -46,7 +45,7 @@ const SolutionsSection = () => {
               <div className="md:col-span-6">
                 <p className="leading-relaxed text-muted-foreground">{line.desc}</p>
                 {i === 2 && (
-                  <a href={CONTACT.academy} target="_blank" rel="noopener noreferrer" className="link-inline mt-4">
+                  <a href="#oxlearning" className="link-inline mt-4">
                     {t("solutions.academyCta")} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                 )}

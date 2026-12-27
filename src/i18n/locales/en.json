@@ -28,12 +28,20 @@
   },
   "evidence": {
     "label": "Published evidence",
-    "estimated": "Estimated savings",
-    "note": "Estimated savings of the PENTA model as reported in ASCO/JCO 2024. They are not audited accounting results or a promise of results.",
+    "estimated": "Estimated savings · ASCO/JCO 2024",
+    "note": "Estimated savings of the PENTA model reported in ASCO/JCO 2024, corresponding to the indicated phases in each country.",
     "source": "View source: J Clin Oncol 2024, abstract e13783",
     "figures": [
-      { "country": "Colombia", "value": "USD 1.5 million", "phase": "Phase 2" },
-      { "country": "Peru", "value": "USD 800 thousand", "phase": "Phase 1" }
+      {
+        "country": "Colombia",
+        "value": "USD 1.5 million",
+        "phase": "Phase 2"
+      },
+      {
+        "country": "Peru",
+        "value": "USD 800 thousand",
+        "phase": "Phase 1"
+      }
     ]
   },
   "solutions": {
@@ -55,7 +63,7 @@
       {
         "title": "OxLEARNING",
         "scope": "Training and adoption",
-        "desc": "We train teams to adopt the new models and tools in their practice. Courses include OxTutor, an AI tutor available exclusively to students."
+        "desc": "Applied learning to help healthcare teams adopt new capabilities."
       },
       {
         "title": "Research and evidence",
@@ -63,7 +71,7 @@
         "desc": "We validate models and tools, assess therapeutic value with health economics methods and publish what we learn."
       }
     ],
-    "academyCta": "Visit the OxLEARNING academy",
+    "academyCta": "Discover OxLEARNING",
     "agentsTitle": "Featured agents",
     "agentsNote": "They play a supporting role within each process. Clinical and administrative decisions remain with professionals.",
     "agents": {
@@ -134,62 +142,60 @@
     "note": "Integrations between these components are enabled progressively, according to each organization's scope and systems."
   },
   "impact": {
-    "tag": "Verifiable results",
-    "title1": "Impact, with the evidence",
-    "titleAccent": "we can show today.",
-    "lead": "Four experiences presented anonymously. We distinguish published results from indicators still under evaluation.",
+    "tag": "Success stories",
+    "title1": "Value that transforms",
+    "titleAccent": "healthcare management.",
+    "lead": "More consistent decisions, better connected teams and smarter use of resources.",
     "caseLabel": "Case",
     "challenge": "Challenge",
     "intervention": "Intervention",
-    "evidence": "Available evidence",
-    "indicators": "Evaluation indicators",
-    "sourceCta": "View abstract",
     "cases": [
       {
-        "type": "Private insurer",
+        "type": "Private insurers",
         "place": "Colombia / Peru",
-        "title": "Optimization of the cancer management model with PENTA.",
-        "challenge": "Fragmented cancer care, with clinical variability and pressure from technology costs.",
-        "intervention": "Control towers, clinical pathways and agreements, value audit, technology management and contracting.",
-        "evidence": "Estimated savings of the model published in ASCO/JCO 2024: Colombia, USD 1.5 million (phase 2); Peru, USD 800 thousand (phase 1). These are model estimates for each country, not savings attributed individually to any entity or audited accounting results.",
-        "indicators": [],
-        "cited": true
+        "title": "Reduction in mean cost per oncology event",
+        "challenge": "Integrate cancer management and optimize resource use.",
+        "intervention": "PENTA model with control towers, value audit, technology management and contracting; provider network optimization, pharmaceutical industry negotiations, joint clinical pathways and hybrid medical boards.",
+        "result": "Better alignment of the provider network and clinical and commercial agreements.",
+        "metric": "12%",
+        "metricContext": "Across private insurance experiences in Colombia and Peru."
       },
       {
         "type": "Outpatient cancer network",
         "place": "",
-        "title": "Coordinating care along the patient journey.",
-        "challenge": "Keeping care continuous when several services and teams are involved.",
-        "intervention": "Longitudinal navigation, hybrid boards, documentary consistency and coordinated decisions.",
-        "evidence": "No figures reported. Indicators defined for follow-up:",
-        "indicators": ["Timeliness", "Continuity", "Cases reviewed"],
-        "cited": false
+        "title": "Better coordinated care throughout the patient journey",
+        "challenge": "Connect services and teams to maintain continuity of care.",
+        "intervention": "Modernized longitudinal navigation, hybrid boards, medical culture management and alignment of clinical teams.",
+        "result": "Clinical coordination and documentary consistency for shared decisions.",
+        "metric": "",
+        "metricContext": ""
       },
       {
         "type": "Public policy agency (data)",
         "place": "",
-        "title": "Document assessment and indicator structuring.",
-        "challenge": "Assessing a high volume of documents with consistent criteria.",
-        "intervention": "Document assessment and indicator structuring with AI, with human review of the evidence and of discrepancies.",
-        "evidence": "No figures reported. Indicators defined for follow-up:",
-        "indicators": ["Coverage", "Quality of evidence", "Agreement"],
-        "cited": false
+        "title": "Organized information to guide management",
+        "challenge": "Turn large volumes of information into useful indicators.",
+        "intervention": "Pioneering cognitive architecture, automated document structuring and AI-assisted indicator extraction with human review.",
+        "result": "Structured documentation and management indicators with human review of the evidence.",
+        "metric": "",
+        "metricContext": ""
       },
       {
         "type": "High-complexity hospital",
         "place": "",
-        "title": "AI-assisted concurrent clinical audit.",
-        "challenge": "Sustaining concurrent audit under a heavy administrative workload.",
-        "intervention": "AI-assisted concurrent clinical audit and traceability of appropriateness. Reducing the administrative workload is a project goal.",
-        "evidence": "No figures reported. Indicators defined for follow-up:",
-        "indicators": ["Net time", "Agreement", "Cases audited"],
-        "cited": false
+        "title": "Greater traceability and better contractual reconciliation",
+        "challenge": "Align clinical appropriateness with contractual risk management.",
+        "intervention": "AI-supported appropriateness audit, reconciliation and adjustment of contractual risk bands under human oversight.",
+        "result": "Better reconciliation, risk-band adjustment, operational efficiency and traceable decisions.",
+        "metric": "",
+        "metricContext": ""
       }
     ],
     "scienceTitle": "Scientific evidence",
-    "scienceText": "Publicly available publication describing the PENTA model and its estimated results.",
+    "scienceText": "Published evidence of the PENTA model: estimated savings of USD 1.5 million in Colombia (phase 2) and USD 800 thousand in Peru (phase 1).",
     "scienceCite": "PENTA as a model for advanced integrated cancer management in low-resource settings. Journal of Clinical Oncology 42, 2024 (suppl 16; abstr e13783).",
-    "scienceCta": "Read on ASCO Publications"
+    "scienceCta": "Read on ASCO Publications",
+    "results": "Results"
   },
   "team": {
     "tag": "Who we are",
@@ -229,7 +235,29 @@
     "navigation": "Navigation",
     "company": "Company",
     "media": "Media",
-    "disclaimer": "The figures cited are published estimates and do not constitute a guarantee of results. The AI tools described play a supporting role under human oversight.",
+    "disclaimer": "The ASCO/JCO savings are published estimates and do not constitute a guarantee of results. The AI tools described play a supporting role under human oversight.",
     "rights": "All rights reserved."
+  },
+  "learning": {
+    "tag": "OxLEARNING",
+    "title1": "Learning to",
+    "titleAccent": "transform healthcare.",
+    "lead": "Learning in medical AI, management, economics and applied analytics to help healthcare teams adopt real new capabilities.",
+    "entries": [
+      {
+        "title": "Courses and programs",
+        "desc": "Applied knowledge connecting medicine, management, economics and analytics with practice."
+      },
+      {
+        "title": "Institutional training and learning experiences",
+        "desc": "Bootcamps and workshops to develop capabilities with your organization's teams."
+      },
+      {
+        "title": "Intelligent tutoring",
+        "desc": "OxTutor supports learning as an assistant available exclusively to OxLEARNING students."
+      }
+    ],
+    "cta": "Explore OxLEARNING",
+    "organizationCta": "Training for my organization"
   }
 }

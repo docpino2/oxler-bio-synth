@@ -9,9 +9,9 @@ interface ImpactCase {
   title: string;
   challenge: string;
   intervention: string;
-  evidence: string;
-  indicators: string[];
-  cited: boolean;
+  result: string;
+  metric: string;
+  metricContext: string;
 }
 
 const ImpactSection = () => {
@@ -35,11 +35,17 @@ const ImpactSection = () => {
                   <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-primary">
                     {t("impact.caseLabel")} 0{i + 1}{c.place ? ` · ${c.place}` : ""}
                   </p>
-                  <h3 className="mt-3 text-2xl">{c.type}</h3>
-                  <p className="mt-2 text-muted-foreground">{c.title}</p>
+                  {c.metric && <p className="mt-4 text-5xl font-semibold tracking-tight text-primary md:text-6xl">{c.metric}</p>}
+                  <h3 className="mt-3 text-2xl">{c.title}</h3>
+                  {c.metricContext && <p className="mt-2 text-sm text-muted-foreground">{c.metricContext}</p>}
+                  <p className="mt-4 text-sm font-medium">{c.type}</p>
                 </div>
 
                 <dl className="grid gap-6 sm:grid-cols-3 lg:col-span-8">
+                  <div className="border-l-2 border-secondary pl-4">
+                    <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-secondary">{t("impact.results")}</dt>
+                    <dd className="mt-2 text-sm leading-relaxed">{c.result}</dd>
+                  </div>
                   <div>
                     <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">{t("impact.challenge")}</dt>
                     <dd className="mt-2 text-sm leading-relaxed">{c.challenge}</dd>
@@ -47,26 +53,6 @@ const ImpactSection = () => {
                   <div>
                     <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">{t("impact.intervention")}</dt>
                     <dd className="mt-2 text-sm leading-relaxed">{c.intervention}</dd>
-                  </div>
-                  <div className="border-l-2 border-secondary pl-4">
-                    <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-secondary">
-                      {c.cited ? t("impact.evidence") : t("impact.indicators")}
-                    </dt>
-                    <dd className="mt-2 text-sm leading-relaxed">
-                      {c.evidence}
-                      {c.indicators.length > 0 && (
-                        <ul className="mt-2 list-disc pl-4">
-                          {c.indicators.map((ind) => (
-                            <li key={ind}>{ind}</li>
-                          ))}
-                        </ul>
-                      )}
-                      {c.cited && (
-                        <a href={CONTACT.ascoSource} target="_blank" rel="noopener noreferrer" className="link-inline mt-3">
-                          {t("impact.sourceCta")} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                        </a>
-                      )}
-                    </dd>
                   </div>
                 </dl>
               </div>

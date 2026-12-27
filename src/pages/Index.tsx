@@ -4,6 +4,7 @@ import EvidenceBand from "@/components/EvidenceBand";
 import SolutionsSection from "@/components/SolutionsSection";
 import PentaSection from "@/components/PentaSection";
 import ImpactSection from "@/components/ImpactSection";
+import OxLearningSection from "@/components/OxLearningSection";
 import TeamSection from "@/components/TeamSection";
 import AlliesSection from "@/components/AlliesSection";
 import ContactSection from "@/components/ContactSection";
@@ -22,6 +23,7 @@ const Index = () => {
         <SolutionsSection />
         <PentaSection />
         <ImpactSection />
+        <OxLearningSection />
         <TeamSection />
         <AlliesSection />
         <ContactSection />

@@ -9,6 +9,7 @@ const FooterSection = () => {
     { label: t("nav.soluciones"), href: "#soluciones" },
     { label: t("nav.penta"), href: "#penta" },
     { label: t("nav.impacto"), href: "#impacto" },
+    { label: "OxLEARNING", href: "#oxlearning" },
     { label: t("nav.equipo"), href: "#equipo" },
     { label: t("allies.short"), href: "#aliados" },
     { label: t("nav.contacto"), href: "#contacto" },

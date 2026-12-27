@@ -28,12 +28,20 @@
   },
   "evidence": {
     "label": "Evidencia publicada",
-    "estimated": "Ahorro estimado",
-    "note": "Ahorros estimados del modelo PENTA reportados en ASCO/JCO 2024. No son resultados contables auditados ni una promesa de resultado.",
+    "estimated": "Ahorro estimado · ASCO/JCO 2024",
+    "note": "Ahorros estimados del modelo PENTA reportados en ASCO/JCO 2024, correspondientes a las fases indicadas en cada país.",
     "source": "Ver fuente: J Clin Oncol 2024, abstract e13783",
     "figures": [
-      { "country": "Colombia", "value": "USD 1,5 millones", "phase": "Fase 2" },
-      { "country": "Perú", "value": "USD 800 mil", "phase": "Fase 1" }
+      {
+        "country": "Colombia",
+        "value": "USD 1,5 millones",
+        "phase": "Fase 2"
+      },
+      {
+        "country": "Perú",
+        "value": "USD 800 mil",
+        "phase": "Fase 1"
+      }
     ]
   },
   "solutions": {
@@ -55,7 +63,7 @@
       {
         "title": "OxLEARNING",
         "scope": "Formación y adopción",
-        "desc": "Formamos a los equipos para que adopten los nuevos modelos y herramientas en su práctica. Los cursos incluyen OxTutor, un tutor con IA de uso exclusivo para estudiantes."
+        "desc": "Formación aplicada para que los equipos de salud adopten nuevas capacidades."
       },
       {
         "title": "Investigación y evidencia",
@@ -63,7 +71,7 @@
         "desc": "Validamos modelos y herramientas, evaluamos valor terapéutico con métodos de economía de la salud y publicamos lo aprendido."
       }
     ],
-    "academyCta": "Visitar la academia OxLEARNING",
+    "academyCta": "Conocer OxLEARNING",
     "agentsTitle": "Agentes destacados",
     "agentsNote": "Cumplen funciones de apoyo dentro de cada proceso. Las decisiones clínicas y administrativas permanecen a cargo de profesionales.",
     "agents": {
@@ -134,62 +142,60 @@
     "note": "Las integraciones entre estos componentes se habilitan de forma progresiva, según el alcance y los sistemas de cada organización."
   },
   "impact": {
-    "tag": "Resultados verificables",
-    "title1": "Impacto, con la evidencia",
-    "titleAccent": "que hoy podemos mostrar.",
-    "lead": "Cuatro experiencias presentadas de forma anónima. Distinguimos entre resultados publicados e indicadores que aún están en evaluación.",
+    "tag": "Casos de éxito",
+    "title1": "Valor que transforma",
+    "titleAccent": "la gestión en salud.",
+    "lead": "Decisiones más consistentes, equipos mejor articulados y recursos mejor utilizados.",
     "caseLabel": "Caso",
     "challenge": "Reto",
     "intervention": "Intervención",
-    "evidence": "Evidencia disponible",
-    "indicators": "Indicadores de evaluación",
-    "sourceCta": "Ver abstract",
     "cases": [
       {
-        "type": "Asegurador privado",
+        "type": "Aseguradores privados",
         "place": "Colombia / Perú",
-        "title": "Optimización del modelo de gestión de cáncer mediante PENTA.",
-        "challenge": "Atención oncológica fragmentada, con variabilidad clínica y presión por el costo de las tecnologías.",
-        "intervention": "Torres de control, rutas y acuerdos clínicos, auditoría de valor, gestión de tecnologías y contratación.",
-        "evidence": "Ahorro estimado del modelo publicado en ASCO/JCO 2024: Colombia, USD 1,5 millones (fase 2); Perú, USD 800 mil (fase 1). Son estimaciones del modelo en cada país, no un ahorro atribuido individualmente a una entidad ni un resultado contable auditado.",
-        "indicators": [],
-        "cited": true
+        "title": "Disminución del costo medio por evento oncológico",
+        "challenge": "Integrar la gestión del cáncer y optimizar el uso de recursos.",
+        "intervention": "Modelo PENTA con torres de control, auditoría de valor, gestión de tecnologías y contratación; optimización de la red, negociaciones con la industria farmacéutica, vías clínicas conjuntas y juntas médicas híbridas.",
+        "result": "Mejor articulación de la red de prestación y de los acuerdos clínicos y comerciales.",
+        "metric": "12%",
+        "metricContext": "En experiencias de aseguramiento privado en Colombia y Perú."
       },
       {
         "type": "Red ambulatoria de cáncer",
         "place": "",
-        "title": "Coordinación de la atención a lo largo del recorrido del paciente.",
-        "challenge": "Dar continuidad a la atención cuando intervienen varios servicios y equipos.",
-        "intervention": "Navegación longitudinal, juntas híbridas, consistencia documental y decisiones coordinadas.",
-        "evidence": "Sin cifras reportadas. Indicadores definidos para el seguimiento:",
-        "indicators": ["Oportunidad", "Continuidad", "Casos revisados"],
-        "cited": false
+        "title": "Atención más coordinada a lo largo del recorrido del paciente",
+        "challenge": "Conectar servicios y equipos para dar continuidad a la atención.",
+        "intervention": "Modernización de la navegación longitudinal, juntas híbridas, gestión de la cultura médica y articulación de equipos clínicos.",
+        "result": "Coordinación clínica y consistencia documental para decisiones compartidas.",
+        "metric": "",
+        "metricContext": ""
       },
       {
         "type": "Agencia de política pública en datos",
         "place": "",
-        "title": "Evaluación documental y estructuración de indicadores.",
-        "challenge": "Evaluar un alto volumen de documentos con criterios consistentes.",
-        "intervention": "Evaluación documental y estructuración de indicadores mediante IA, con revisión humana de la evidencia y de las discrepancias.",
-        "evidence": "Sin cifras reportadas. Indicadores definidos para el seguimiento:",
-        "indicators": ["Cobertura", "Calidad de la evidencia", "Concordancia"],
-        "cited": false
+        "title": "Información organizada para orientar la gestión",
+        "challenge": "Convertir grandes volúmenes de información en indicadores útiles.",
+        "intervention": "Arquitectura cognitiva pionera, estructuración documental automatizada y extracción de indicadores con IA y revisión humana.",
+        "result": "Documentación estructurada e indicadores de gestión con revisión humana de la evidencia.",
+        "metric": "",
+        "metricContext": ""
       },
       {
         "type": "Hospital de alta complejidad",
         "place": "",
-        "title": "Auditoría clínica concurrente asistida por IA.",
-        "challenge": "Sostener la auditoría concurrente con una alta carga administrativa.",
-        "intervention": "Auditoría clínica concurrente asistida por IA y trazabilidad de la pertinencia. Reducir la carga administrativa es un objetivo del proyecto.",
-        "evidence": "Sin cifras reportadas. Indicadores definidos para el seguimiento:",
-        "indicators": ["Tiempo neto", "Concordancia", "Casos auditados"],
-        "cited": false
+        "title": "Mayor trazabilidad y mejor conciliación contractual",
+        "challenge": "Articular la pertinencia clínica con la gestión del riesgo contractual.",
+        "intervention": "Auditoría de pertinencia apoyada en IA, conciliación y ajuste de las bandas de riesgo contractuales, bajo supervisión humana.",
+        "result": "Mejor conciliación, ajuste de bandas de riesgo, eficiencia operacional y trazabilidad de decisiones.",
+        "metric": "",
+        "metricContext": ""
       }
     ],
     "scienceTitle": "Evidencia científica",
-    "scienceText": "Publicación de acceso público que describe el modelo PENTA y sus resultados estimados.",
+    "scienceText": "Evidencia publicada del modelo PENTA: ahorro estimado de USD 1,5 millones en Colombia (fase 2) y USD 800 mil en Perú (fase 1).",
     "scienceCite": "PENTA as a model for advanced integrated cancer management in low-resource settings. Journal of Clinical Oncology 42, 2024 (suppl 16; abstr e13783).",
-    "scienceCta": "Leer en ASCO Publications"
+    "scienceCta": "Leer en ASCO Publications",
+    "results": "Resultados"
   },
   "team": {
     "tag": "Quiénes somos",
@@ -229,7 +235,29 @@
     "navigation": "Navegación",
     "company": "Empresa",
     "media": "Medios",
-    "disclaimer": "Las cifras citadas son estimaciones publicadas y no constituyen garantía de resultados. Las herramientas de IA descritas cumplen funciones de apoyo bajo supervisión humana.",
+    "disclaimer": "Los ahorros de ASCO/JCO son estimaciones publicadas y no constituyen garantía de resultados. Las herramientas de IA descritas cumplen funciones de apoyo bajo supervisión humana.",
     "rights": "Todos los derechos reservados."
+  },
+  "learning": {
+    "tag": "OxLEARNING",
+    "title1": "Formación para",
+    "titleAccent": "transformar la salud.",
+    "lead": "Aprendizaje de IA médica, gestión, economía y analítica aplicada para que los equipos de salud adopten nuevas capacidades reales.",
+    "entries": [
+      {
+        "title": "Cursos y programas",
+        "desc": "Conocimiento aplicado para conectar medicina, gestión, economía y analítica con la práctica."
+      },
+      {
+        "title": "Formación institucional y experiencias de aprendizaje",
+        "desc": "Bootcamps y talleres para desarrollar capacidades con los equipos de su organización."
+      },
+      {
+        "title": "Tutoría inteligente",
+        "desc": "OxTutor acompaña el aprendizaje como agente de apoyo exclusivo para estudiantes de OxLEARNING."
+      }
+    ],
+    "cta": "Explorar OxLEARNING",
+    "organizationCta": "Formación para mi organización"
   }
 }
