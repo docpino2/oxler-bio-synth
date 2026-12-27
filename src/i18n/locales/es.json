@@ -13,9 +13,9 @@
     "language": "Cambiar idioma"
   },
   "hero": {
-    "eyebrow": "Empresa médica nativa en IA",
-    "title1": "Transformamos la gestión de la salud con",
-    "titleAccent": "medicina, datos e inteligencia artificial.",
+    "eyebrow": "Ingeniería de valor en salud",
+    "title1": "Somos una empresa médica",
+    "titleAccent": "nativa en IA.",
     "text": "Construimos arquitecturas de valor desde la especialización humana, el rediseño de procesos y la gestión del cambio. Integramos datos e inteligencia artificial para potenciar las decisiones clínicas, la eficiencia operacional y la sostenibilidad de las organizaciones de salud.",
     "cta1": "Conozca nuestro impacto",
     "cta2": "Explore PENTA",
@@ -87,9 +87,9 @@
   },
   "penta": {
     "tag": "Cómo lo hacemos",
-    "title1": "PENTA: cinco ejes que se trabajan",
-    "titleAccent": "de forma simultánea.",
-    "lead": "PENTA parte del conocimiento experto y del diagnóstico del proceso. Integra cinco ejes interdependientes y acompaña su implementación y adopción para transformar la práctica real.",
+    "title1": "PENTA®: nuestro modelo propietario",
+    "titleAccent": "de optimización en salud.",
+    "lead": "PENTA® es un modelo de optimización propietario de OxLER y marca registrada. Parte del conocimiento experto y del diagnóstico del proceso, integra cinco ejes interdependientes y acompaña su implementación y adopción para transformar la práctica real.",
     "deliverableLabel": "Entregable",
     "axes": [
       {

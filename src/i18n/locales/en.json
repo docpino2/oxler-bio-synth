@@ -13,9 +13,9 @@
     "language": "Change language"
   },
   "hero": {
-    "eyebrow": "AI-native medical company",
-    "title1": "We transform healthcare management with",
-    "titleAccent": "medicine, data and artificial intelligence.",
+    "eyebrow": "Value engineering in healthcare",
+    "title1": "We are a medical company",
+    "titleAccent": "AI-native by design.",
     "text": "We build value architectures grounded in human expertise, process redesign and change management. We integrate data and artificial intelligence to strengthen clinical decisions, operational efficiency and the sustainability of healthcare organizations.",
     "cta1": "See our impact",
     "cta2": "Explore PENTA",
@@ -87,9 +87,9 @@
   },
   "penta": {
     "tag": "How we do it",
-    "title1": "PENTA: five axes worked on",
-    "titleAccent": "simultaneously.",
-    "lead": "PENTA starts with expert knowledge and a process assessment. It integrates five interdependent axes and supports their implementation and adoption to transform everyday practice.",
+    "title1": "PENTA®: our proprietary model",
+    "titleAccent": "for healthcare optimization.",
+    "lead": "PENTA® is a proprietary optimization model developed by OxLER and a registered trademark. It starts with expert knowledge and a process assessment, integrates five interdependent axes and supports their implementation and adoption to transform everyday practice.",
     "deliverableLabel": "Deliverable",
     "axes": [
       {
