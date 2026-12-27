@@ -18,6 +18,7 @@ import logoUniandes from "@/assets/logo-uniandes.png";
 import logoAipocrates from "@/assets/logo-aipocrates.png";
 import logoMitCriticalData from "@/assets/logo-mit-critical-data.png";
 import logoZadorex from "@/assets/logo-zadorex.png";
+import logoCac from "@/assets/logo-cuenta-de-alto-costo.png.asset.json";
 
 const pharmaLogos: { name: string; logo: string }[] = [
   { name: "Johnson & Johnson", logo: logoJnj },
@@ -37,6 +38,7 @@ const stakeholderLogos: { name: string; logo: string }[] = [
   { name: "Unidad Oncológica Surcolombiana", logo: logoUso },
   { name: "RIMAC Seguros", logo: logoRimac },
   { name: "Seguros Bolívar", logo: logoSegurosBolivar },
+  { name: "Cuenta de Alto Costo", logo: logoCac.url },
 ];
 
 const academicLogos: { name: string; logo: string }[] = [
@@ -68,7 +70,7 @@ const AlliesSection = () => {
                 {category.logos.map((ally) => (
                   <li key={ally.name} className="flex h-16 items-center justify-start">
                     <span className="flex items-center justify-center">
-                      <img src={ally.logo} alt={ally.name} loading="lazy" className="max-h-12 max-w-[140px] object-contain mix-blend-multiply" />
+                      <img src={ally.logo} alt={ally.name} loading="lazy" className={ally.name === "Cuenta de Alto Costo" ? "h-auto w-[104px] max-w-full object-contain" : "max-h-12 max-w-[140px] object-contain mix-blend-multiply"} />
                     </span>
                   </li>
                 ))}

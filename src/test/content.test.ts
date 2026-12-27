@@ -17,7 +17,7 @@ const keyPaths = (value: unknown, prefix = ""): string[] => {
 // Organizations shown in the collaborations block; none may appear in the impact cases.
 const organizationNames = [
   "johnson", "sanofi", "roche", "astrazeneca", "abbott", "lilly", "cardio", "hospital internacional",
-  "militar", "ctic", "neuroncol", "surcolombiana", "rimac", "bolívar", "bolivar", "andes", "aipocrat", "mit ", "zadorex",
+  "militar", "ctic", "neuroncol", "surcolombiana", "rimac", "bolívar", "bolivar", "andes", "aipocrat", "mit ", "zadorex", "cuenta de alto costo",
 ];
 
 describe("landing content rules", () => {
