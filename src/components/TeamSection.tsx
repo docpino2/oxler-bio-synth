@@ -25,7 +25,7 @@ const groups: { key: string; members: Member[] }[] = [
   {
     key: "leadership",
     members: [
-      { name: "Luis Eduardo Pino V.", role: "Socio Fundador y CEO", description: "Médico Hematólogo y Oncólogo · Especialista en IA/ML", photo: fotoLuisPino },
+      { name: "Luis Eduardo Pino V.", role: "Socio Fundador y CEO", description: "Médico Hematólogo y Oncólogo · Magíster en Administración (MBA) · Magíster en IA/ML · Experto en Farmacoeconomía", photo: fotoLuisPino },
       { name: "Andrea Franco Corredor", role: "Socio Fundador y Gerente General", description: "Médica Oftalmóloga", photo: fotoAndreaFranco },
     ],
   },
