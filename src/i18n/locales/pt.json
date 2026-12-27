@@ -221,6 +221,49 @@
     "stakeholders": "Instituições do setor saúde",
     "academic": "Academia e alianças"
   },
+  "conversation": {
+    "tag": "Vamos conversar",
+    "title": "Como podemos ajudar você?",
+    "cta": "Vamos conversar",
+    "entries": [
+      {
+        "topic": "Transformação de modelos de atenção",
+        "question": "Você precisa redesenhar um modelo de atenção ou gerir melhor uma população?",
+        "answer": "Diagnóstico PENTA e redesenho de linhas de cuidado e da operação.",
+        "message": "Olá OxLER, tenho interesse em redesenhar um modelo de atenção ou melhorar a gestão de uma população."
+      },
+      {
+        "topic": "Eficiência operacional e auditoria",
+        "question": "A variabilidade clínica, o alto custo ou o retrabalho estão afetando seus resultados?",
+        "answer": "Análise aplicada e auditoria de valor para identificar e intervir em oportunidades.",
+        "message": "Olá OxLER, tenho interesse em melhorar a eficiência operacional e a auditoria de valor."
+      },
+      {
+        "topic": "Estratégia e IA em ação",
+        "question": "Você quer criar uma unidade de IA médica ou levar uma ideia clínica à produção?",
+        "answer": "Governança, desenho de agentes e desenvolvimento digital clínico com a equipe de saúde.",
+        "message": "Olá OxLER, tenho interesse em criar uma unidade de IA médica ou levar uma ideia clínica à produção."
+      },
+      {
+        "topic": "Tecnologia e contratação",
+        "question": "Você precisa negociar melhor, avaliar o valor de uma tecnologia ou desenhar um contrato?",
+        "answer": "HEOR, modelagem econômica e contratação inteligente.",
+        "message": "Olá OxLER, tenho interesse em avaliar tecnologias e melhorar a negociação e a contratação."
+      },
+      {
+        "topic": "Educação e EdTech",
+        "question": "Sua equipe precisa aprender, adotar tecnologias ou desenvolver novas capacidades?",
+        "answer": "Cursos, programas institucionais sob medida, experiências OxLEARNING e EdTech.",
+        "message": "Olá OxLER, tenho interesse na formação da minha equipe e nas soluções de Educação e EdTech."
+      },
+      {
+        "topic": "Pesquisa e evidências",
+        "question": "Você quer medir resultados reais ou validar uma solução de IA?",
+        "answer": "Pesquisa aplicada, análise de dados, validação e produção científica.",
+        "message": "Olá OxLER, tenho interesse em medir resultados ou validar uma solução de IA."
+      }
+    ]
+  },
   "contact": {
     "tag": "Como começar",
     "title1": "Vamos conversar sobre",

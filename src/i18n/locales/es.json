@@ -221,6 +221,49 @@
     "stakeholders": "Instituciones del sector salud",
     "academic": "Academia y alianzas"
   },
+  "conversation": {
+    "tag": "Hablemos",
+    "title": "¿Cómo podemos ayudarte?",
+    "cta": "Conversemos",
+    "entries": [
+      {
+        "topic": "Transformación de modelos de atención",
+        "question": "¿Necesitas rediseñar un modelo de atención o gestionar mejor una población?",
+        "answer": "Diagnóstico PENTA y rediseño de rutas y operación.",
+        "message": "Hola OxLER, me interesa rediseñar un modelo de atención o mejorar la gestión de una población."
+      },
+      {
+        "topic": "Eficiencia operacional y auditoría",
+        "question": "¿La variabilidad clínica, el alto costo o el reproceso están afectando tus resultados?",
+        "answer": "Analítica aplicada y auditoría de valor para identificar e intervenir oportunidades.",
+        "message": "Hola OxLER, me interesa mejorar la eficiencia operacional y la auditoría de valor."
+      },
+      {
+        "topic": "Estrategia e IA en acción",
+        "question": "¿Quieres crear una unidad de IA médica o llevar una idea clínica a producción?",
+        "answer": "Gobernanza, diseño de agentes y fábrica digital clínica con el equipo de salud.",
+        "message": "Hola OxLER, me interesa crear una unidad de IA médica o llevar una idea clínica a producción."
+      },
+      {
+        "topic": "Tecnología y contratación",
+        "question": "¿Necesitas negociar mejor, evaluar el valor de una tecnología o diseñar un contrato?",
+        "answer": "HEOR, modelación económica y contratación inteligente.",
+        "message": "Hola OxLER, me interesa evaluar tecnologías y mejorar la negociación y contratación."
+      },
+      {
+        "topic": "Educación y EdTech",
+        "question": "¿Tu equipo necesita aprender, adoptar tecnologías o desarrollar nuevas capacidades?",
+        "answer": "Cursos, programas institucionales a medida, experiencias OxLEARNING y EdTech.",
+        "message": "Hola OxLER, me interesa la formación de mi equipo y las soluciones de Educación y EdTech."
+      },
+      {
+        "topic": "Investigación y evidencia",
+        "question": "¿Quieres medir resultados reales o validar una solución de IA?",
+        "answer": "Investigación aplicada, analítica, validación y producción científica.",
+        "message": "Hola OxLER, me interesa medir resultados o validar una solución de IA."
+      }
+    ]
+  },
   "contact": {
     "tag": "Cómo empezar",
     "title1": "Conversemos sobre",

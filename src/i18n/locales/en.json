@@ -221,6 +221,49 @@
     "stakeholders": "Healthcare institutions",
     "academic": "Academia and alliances"
   },
+  "conversation": {
+    "tag": "Let’s talk",
+    "title": "How can we help you?",
+    "cta": "Let’s talk",
+    "entries": [
+      {
+        "topic": "Transforming care models",
+        "question": "Do you need to redesign a care model or better manage a population?",
+        "answer": "PENTA assessment and redesign of care pathways and operations.",
+        "message": "Hello OxLER, I am interested in redesigning a care model or improving population management."
+      },
+      {
+        "topic": "Operational efficiency and auditing",
+        "question": "Are clinical variability, high costs or rework affecting your results?",
+        "answer": "Applied analytics and value-based auditing to identify and address opportunities.",
+        "message": "Hello OxLER, I am interested in improving operational efficiency and value-based auditing."
+      },
+      {
+        "topic": "Strategy and AI in action",
+        "question": "Do you want to create a medical AI unit or bring a clinical idea into production?",
+        "answer": "Governance, agent design and clinical digital development with the healthcare team.",
+        "message": "Hello OxLER, I am interested in creating a medical AI unit or bringing a clinical idea into production."
+      },
+      {
+        "topic": "Technology and contracting",
+        "question": "Do you need to negotiate better, assess a technology’s value or design a contract?",
+        "answer": "HEOR, economic modeling and intelligent contracting.",
+        "message": "Hello OxLER, I am interested in assessing technologies and improving negotiation and contracting."
+      },
+      {
+        "topic": "Education & EdTech",
+        "question": "Does your team need to learn, adopt technologies or develop new capabilities?",
+        "answer": "Courses, tailored institutional programs, OxLEARNING experiences and EdTech.",
+        "message": "Hello OxLER, I am interested in training my team and exploring Education & EdTech solutions."
+      },
+      {
+        "topic": "Research and evidence",
+        "question": "Do you want to measure real outcomes or validate an AI solution?",
+        "answer": "Applied research, analytics, validation and scientific publications.",
+        "message": "Hello OxLER, I am interested in measuring outcomes or validating an AI solution."
+      }
+    ]
+  },
   "contact": {
     "tag": "How to start",
     "title1": "Let's talk about",

@@ -27,6 +27,17 @@ describe("landing content rules", () => {
   });
 
   for (const [lang, locale] of Object.entries(locales)) {
+    it(`${lang}: six customer interests generate distinct localized WhatsApp links`, () => {
+      expect(locale.conversation.entries).toHaveLength(6);
+      expect(new Set(locale.conversation.entries.map(entry => entry.message)).size).toBe(6);
+      for (const entry of locale.conversation.entries) {
+        const url = new URL(whatsappUrl(entry.message));
+        expect(url.origin + url.pathname).toBe("https://wa.me/573103291325");
+        expect(url.searchParams.get("text")).toBe(entry.message);
+        expect(entry.message).not.toBe(locale.contact.whatsappMessage);
+      }
+    });
+
     it(`${lang}: cases 2–4 describe qualitative value without invented figures`, () => {
       const cases = locale.impact.cases;
       expect(cases).toHaveLength(4);

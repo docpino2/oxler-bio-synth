@@ -1,13 +1,46 @@
 import { useTranslation } from "react-i18next";
 import { Mail, MessageCircle, Phone } from "lucide-react";
 import { CONTACT, whatsappUrl } from "@/lib/contact";
+import SectionHeader from "./SectionHeader";
+
+interface ConversationEntry {
+  topic: string;
+  question: string;
+  answer: string;
+  message: string;
+}
 
 const ContactSection = () => {
   const { t } = useTranslation();
+  const entries = t("conversation.entries", { returnObjects: true }) as ConversationEntry[];
 
   return (
     <section id="contacto" className="py-20 md:py-28">
-      <div className="container grid gap-12 lg:grid-cols-12 lg:gap-10">
+      <span id="hablemos" data-anchor aria-hidden="true" />
+      <div className="container">
+        <SectionHeader eyebrow={t("conversation.tag")} title={t("conversation.title")} />
+        <ul className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
+          {entries.map((entry) => (
+            <li key={entry.topic} className="flex min-w-0 flex-col border-t border-secondary pt-5">
+              <p className="mb-3 text-xs font-medium text-secondary">{entry.topic}</p>
+              <h3 className="text-xl leading-snug">{entry.question}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{entry.answer}</p>
+              <div className="mt-auto pt-5">
+                <a
+                  href={whatsappUrl(entry.message)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-inline"
+                  aria-label={`${t("conversation.cta")}: ${entry.topic}`}
+                >
+                  {t("conversation.cta")} <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+                </a>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className="container mt-14 grid gap-12 border-t border-border pt-12 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-7">
           <p className="eyebrow mb-5">{t("contact.tag")}</p>
           <h2 className="text-4xl leading-[1.05] md:text-6xl">
