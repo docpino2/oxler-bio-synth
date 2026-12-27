@@ -13,10 +13,10 @@
     "language": "Mudar idioma"
   },
   "hero": {
-    "eyebrow": "Engenharia de valor em saúde",
+    "eyebrow": "Empresa médica nativa em IA",
     "title1": "Transformamos a gestão da saúde com",
     "titleAccent": "medicina, dados e inteligência artificial.",
-    "text": "Desenhamos e implementamos soluções para melhorar as decisões clínicas, a eficiência operacional e a sustentabilidade das organizações de saúde.",
+    "text": "Construímos arquiteturas de valor a partir da especialização humana, do redesenho de processos e da gestão da mudança. Integramos dados e inteligência artificial para potencializar as decisões clínicas, a eficiência operacional e a sustentabilidade das organizações de saúde.",
     "cta1": "Conheça nosso impacto",
     "cta2": "Explore o PENTA",
     "audienceLabel": "Para quem",
@@ -49,7 +49,7 @@
     "tag": "O que resolvemos",
     "title1": "Quatro linhas integradas,",
     "titleAccent": "um mesmo propósito.",
-    "lead": "Desenvolvemos e integramos soluções digitais para resolver processos clínicos e operacionais reais. Cada linha habilita a seguinte: desenho, tecnologia, adoção e evidência.",
+    "lead": "Nossas equipes especializadas desenham soluções em conjunto com as organizações de saúde. A análise de dados, a IA e a gestão da mudança permitem colocá-las em prática e medir seu impacto.",
     "lines": [
       {
         "title": "Consultoria PENTA",
@@ -89,7 +89,7 @@
     "tag": "Como fazemos",
     "title1": "PENTA: cinco eixos trabalhados",
     "titleAccent": "de forma simultânea.",
-    "lead": "O PENTA é o nosso modelo de gestão integral. Parte de um diagnóstico do processo e prioriza intervenções em cinco eixos interdependentes.",
+    "lead": "O PENTA parte do conhecimento especializado e do diagnóstico do processo. Integra cinco eixos interdependentes e acompanha sua implementação e adoção para transformar a prática cotidiana.",
     "deliverableLabel": "Entregável",
     "axes": [
       {

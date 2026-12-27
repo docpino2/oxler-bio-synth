@@ -13,10 +13,10 @@
     "language": "Change language"
   },
   "hero": {
-    "eyebrow": "Value engineering in healthcare",
+    "eyebrow": "AI-native medical company",
     "title1": "We transform healthcare management with",
     "titleAccent": "medicine, data and artificial intelligence.",
-    "text": "We design and implement solutions to improve clinical decisions, operational efficiency and the sustainability of healthcare organizations.",
+    "text": "We build value architectures grounded in human expertise, process redesign and change management. We integrate data and artificial intelligence to strengthen clinical decisions, operational efficiency and the sustainability of healthcare organizations.",
     "cta1": "See our impact",
     "cta2": "Explore PENTA",
     "audienceLabel": "Who we work with",
@@ -49,7 +49,7 @@
     "tag": "What we solve",
     "title1": "Four integrated lines,",
     "titleAccent": "one purpose.",
-    "lead": "We develop and integrate digital solutions to solve real clinical and operational processes. Each line enables the next: design, technology, adoption and evidence.",
+    "lead": "Our specialized teams design solutions together with healthcare organizations. Analytics, AI and change management help put them into practice and measure their impact.",
     "lines": [
       {
         "title": "PENTA consulting",
@@ -89,7 +89,7 @@
     "tag": "How we do it",
     "title1": "PENTA: five axes worked on",
     "titleAccent": "simultaneously.",
-    "lead": "PENTA is our integrated management model. It starts with an assessment of the process and prioritizes interventions across five interdependent axes.",
+    "lead": "PENTA starts with expert knowledge and a process assessment. It integrates five interdependent axes and supports their implementation and adoption to transform everyday practice.",
     "deliverableLabel": "Deliverable",
     "axes": [
       {
