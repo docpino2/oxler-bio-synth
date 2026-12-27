@@ -2,6 +2,7 @@ import { describe, it, expect } from "vitest";
 import es from "@/i18n/locales/es.json";
 import en from "@/i18n/locales/en.json";
 import pt from "@/i18n/locales/pt.json";
+import { CONTACT } from "@/lib/contact";
 
 const locales = { es, en, pt };
 
@@ -52,12 +53,13 @@ describe("landing content rules", () => {
       expect(JSON.stringify(locale.impact)).not.toMatch(/sin cifras|sin verificar|en evaluación|hoy podemos|contables auditados|no figures|under evaluation|show today|audited accounting|sem números|em avaliação|hoje podemos|contábeis auditados|indicadores de evaluaci|evaluation indicators|indicadores de avalia/i);
     });
 
-    it(`${lang}: OxLEARNING has three learning entries and exclusive OxTutor support`, () => {
-      expect(locale.learning.entries).toHaveLength(3);
-      expect(locale.learning.entries[2].desc).toMatch(/OxTutor/);
-      expect(locale.learning.entries[2].desc).toMatch(/exclusiv/i);
+    it(`${lang}: Education includes four distinct offers and four Hub lines`, () => {
+      expect(locale.learning.entries).toHaveLength(4);
+      expect(new Set(locale.learning.entries.map(entry => entry.title)).size).toBe(4);
+      expect(locale.learning.entries[2].lines).toHaveLength(4);
+      expect(locale.learning.entries.filter(entry => entry.cta)).toHaveLength(3);
       expect(locale.solutions.lines).toHaveLength(4);
-      expect(locale.solutions.lines[2].title).toBe("OxLEARNING");
+      expect(JSON.stringify(locale.learning.entries)).not.toMatch(/\d|%/);
     });
 
     it(`${lang}: impact cases name no client or collaborating organization`, () => {
@@ -72,4 +74,10 @@ describe("landing content rules", () => {
       expect(text).not.toMatch(/2[.,]3\s*(mill|milh)/i);
     });
   }
+
+  it("keeps academy and invitation-only Hub links on their public homepages", () => {
+    expect(CONTACT.academy).toBe("https://www.oxlearning.com.co/");
+    expect(CONTACT.educationHub).toBe("https://oxlearninghub.live/");
+    expect(new URL(CONTACT.educationHub).pathname).toBe("/");
+  });
 });

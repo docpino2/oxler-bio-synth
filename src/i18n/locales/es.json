@@ -3,6 +3,7 @@
     "soluciones": "Soluciones",
     "penta": "PENTA",
     "impacto": "Impacto",
+    "educacion": "Educación",
     "equipo": "Equipo",
     "contacto": "Contacto",
     "cta": "Conversemos",
@@ -61,9 +62,9 @@
         "desc": "Estructuramos datos, desarrollamos IA especializada y agentes como servicio, y acompañamos la creación de unidades de IA clínica con gobernanza y supervisión humana."
       },
       {
-        "title": "OxLEARNING",
-        "scope": "Formación y adopción",
-        "desc": "Formación aplicada para que los equipos de salud adopten nuevas capacidades."
+        "title": "Educación y EdTech",
+        "scope": "Aprendizaje aplicado y tecnología educativa",
+        "desc": "Desarrollamos capacidades con la academia OxLEARNING, experiencias de aprendizaje y soluciones educativas a medida."
       },
       {
         "title": "Investigación y evidencia",
@@ -71,7 +72,7 @@
         "desc": "Validamos modelos y herramientas, evaluamos valor terapéutico con métodos de economía de la salud y publicamos lo aprendido."
       }
     ],
-    "academyCta": "Conocer OxLEARNING",
+    "academyCta": "Explore Educación y EdTech",
     "agentsTitle": "Agentes destacados",
     "agentsNote": "Cumplen funciones de apoyo dentro de cada proceso. Las decisiones clínicas y administrativas permanecen a cargo de profesionales.",
     "agents": {
@@ -239,25 +240,62 @@
     "rights": "Todos los derechos reservados."
   },
   "learning": {
-    "tag": "OxLEARNING",
-    "title1": "Formación para",
+    "tag": "Educación y EdTech",
+    "title1": "Educación y EdTech para",
     "titleAccent": "transformar la salud.",
-    "lead": "Aprendizaje de IA médica, gestión, economía y analítica aplicada para que los equipos de salud adopten nuevas capacidades reales.",
+    "lead": "Diseñamos experiencias de aprendizaje y tecnología educativa para desarrollar capacidades reales en las organizaciones de salud.",
     "entries": [
       {
-        "title": "Cursos y programas",
-        "desc": "Conocimiento aplicado para conectar medicina, gestión, economía y analítica con la práctica."
+        "title": "Academia OxLEARNING",
+        "desc": "Cursos propios en IA clínica, economía y administración, alta gerencia biodigital, auditoría y contratación.",
+        "detail": "Cursos y programas propios, adaptados o personalizados según la especialidad, el perfil y los objetivos institucionales.",
+        "lines": [],
+        "cta": "Explorar la academia",
+        "note": ""
       },
       {
-        "title": "Formación institucional y experiencias de aprendizaje",
-        "desc": "Bootcamps y talleres para desarrollar capacidades con los equipos de su organización."
+        "title": "EdTech a medida",
+        "desc": "Diseñamos plataformas y rutas educativas para instituciones: aprendizaje asincrónico con videos y lecturas, preguntas, casos y seguimiento por cohortes.",
+        "detail": "Desarrollamos experiencias de simulación con IA por texto o voz, retroalimentación, tutores inteligentes y gemelos digitales educativos, según los objetivos de cada proyecto.",
+        "lines": [],
+        "cta": "Diseñemos su solución EdTech",
+        "note": ""
       },
       {
-        "title": "Tutoría inteligente",
-        "desc": "OxTutor acompaña el aprendizaje como agente de apoyo exclusivo para estudiantes de OxLEARNING."
+        "title": "Hub de Experiencias OxLEARNING",
+        "desc": "Portafolio de experiencias profesionales diseñadas y ejecutadas por OxLER.",
+        "detail": "",
+        "lines": [
+          {
+            "title": "Inteligencia Estratégica",
+            "desc": "ABAD, decisiones y análisis del entorno."
+          },
+          {
+            "title": "Aprendizaje Inmersivo",
+            "desc": "Simulación, role play y casos."
+          },
+          {
+            "title": "Activación Científica",
+            "desc": "Talleres, tours y aplicación de evidencia."
+          },
+          {
+            "title": "IA y Transformación Tecnológica Médica",
+            "desc": "IA aplicada, gemelos digitales y transformación tecnológica."
+          }
+        ],
+        "cta": "Explorar Hub de Experiencias",
+        "note": "Acceso por invitación"
+      },
+      {
+        "title": "Metodologías educativas propias",
+        "desc": "Diseñamos eventos médicos y científicos desde el problema: Advisory Boards de Alto Desempeño (ABAD), bootcamps clínicos, grupos focales y talleres de activación científica.",
+        "detail": "Trabajamos desde el reto y las habilidades a desarrollar hasta el diseño, la ejecución y la evaluación de su aplicación práctica. Diferenciamos la participación del aprendizaje y las habilidades demostradas.",
+        "lines": [],
+        "cta": "",
+        "note": ""
       }
     ],
-    "cta": "Explorar OxLEARNING",
-    "organizationCta": "Formación para mi organización"
+    "approachTitle": "Un enfoque transversal de aprendizaje",
+    "approachText": "Integramos epistemología emocional y conductual, construccionismo social, investigación-acción participativa, mesas de diálogo participativo, análisis cualitativo, aprendizaje basado en casos, inteligencia colectiva y simulación/role play."
   }
 }

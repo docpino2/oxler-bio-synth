@@ -3,6 +3,7 @@
     "soluciones": "Solutions",
     "penta": "PENTA",
     "impacto": "Impact",
+    "educacion": "Education",
     "equipo": "Team",
     "contacto": "Contact",
     "cta": "Let's talk",
@@ -61,9 +62,9 @@
         "desc": "We structure data, develop specialized AI and agents as a service, and support the creation of clinical AI units with governance and human oversight."
       },
       {
-        "title": "OxLEARNING",
-        "scope": "Training and adoption",
-        "desc": "Applied learning to help healthcare teams adopt new capabilities."
+        "title": "Education & EdTech",
+        "scope": "Applied learning and educational technology",
+        "desc": "We develop capabilities through the OxLEARNING academy, learning experiences and tailored educational solutions."
       },
       {
         "title": "Research and evidence",
@@ -71,7 +72,7 @@
         "desc": "We validate models and tools, assess therapeutic value with health economics methods and publish what we learn."
       }
     ],
-    "academyCta": "Discover OxLEARNING",
+    "academyCta": "Explore Education & EdTech",
     "agentsTitle": "Featured agents",
     "agentsNote": "They play a supporting role within each process. Clinical and administrative decisions remain with professionals.",
     "agents": {
@@ -239,25 +240,62 @@
     "rights": "All rights reserved."
   },
   "learning": {
-    "tag": "OxLEARNING",
-    "title1": "Learning to",
+    "tag": "Education & EdTech",
+    "title1": "Education & EdTech to",
     "titleAccent": "transform healthcare.",
-    "lead": "Learning in medical AI, management, economics and applied analytics to help healthcare teams adopt real new capabilities.",
+    "lead": "We design learning experiences and educational technology to develop real capabilities in healthcare organizations.",
     "entries": [
       {
-        "title": "Courses and programs",
-        "desc": "Applied knowledge connecting medicine, management, economics and analytics with practice."
+        "title": "OxLEARNING Academy",
+        "desc": "Our own courses in clinical AI, economics and administration, biodigital executive management, auditing and contracting.",
+        "detail": "Our courses and programs can be adapted or customized to the specialty, professional profile and institutional objectives.",
+        "lines": [],
+        "cta": "Explore the academy",
+        "note": ""
       },
       {
-        "title": "Institutional training and learning experiences",
-        "desc": "Bootcamps and workshops to develop capabilities with your organization's teams."
+        "title": "Tailored EdTech",
+        "desc": "We design educational platforms and pathways for institutions: asynchronous learning with videos and readings, questions, cases and cohort tracking.",
+        "detail": "We develop text- or voice-based AI simulation experiences, feedback, intelligent tutors and educational digital twins around each project’s objectives.",
+        "lines": [],
+        "cta": "Let’s design your EdTech solution",
+        "note": ""
       },
       {
-        "title": "Intelligent tutoring",
-        "desc": "OxTutor supports learning as an assistant available exclusively to OxLEARNING students."
+        "title": "OxLEARNING Experience Hub",
+        "desc": "A portfolio of professional experiences designed and delivered by OxLER.",
+        "detail": "",
+        "lines": [
+          {
+            "title": "Strategic Intelligence",
+            "desc": "High-Performance Advisory Boards (ABAD), decisions and environmental analysis."
+          },
+          {
+            "title": "Immersive Learning",
+            "desc": "Simulation, role play and cases."
+          },
+          {
+            "title": "Scientific Activation",
+            "desc": "Workshops, tours and applying evidence."
+          },
+          {
+            "title": "AI & Medical Technological Transformation",
+            "desc": "Applied AI, digital twins and technological transformation."
+          }
+        ],
+        "cta": "Explore the Experience Hub",
+        "note": "Access by invitation"
+      },
+      {
+        "title": "Our educational methodologies",
+        "desc": "We design medical and scientific events around the problem: High-Performance Advisory Boards (ABAD), clinical bootcamps, focus groups and scientific activation workshops.",
+        "detail": "From the challenge and skills to develop, we design, deliver and evaluate practical application. We distinguish participation from demonstrated learning and skills.",
+        "lines": [],
+        "cta": "",
+        "note": ""
       }
     ],
-    "cta": "Explore OxLEARNING",
-    "organizationCta": "Training for my organization"
+    "approachTitle": "A cross-cutting approach to learning",
+    "approachText": "We integrate emotional and behavioral epistemology, social constructionism, participatory action research, participatory dialogue, qualitative analysis, case-based learning, collective intelligence and simulation/role play."
   }
 }

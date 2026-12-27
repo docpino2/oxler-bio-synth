@@ -1,2 +1,2 @@
 # Current tasks
-- No open tasks. Success cases and OxLEARNING updated in ES/EN/PT; content tests, render and navigation checked at desktop/tablet/mobile sizes. Changes remain draft-only.
+- No open tasks. Draft-only Education & EdTech expanded in ES/EN/PT; content tests, build, six-link navigation, anchors and CTAs checked at 390, 820 and 1280 px. Public Hub homepage only; no publication or merge.

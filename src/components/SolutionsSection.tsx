@@ -45,7 +45,7 @@ const SolutionsSection = () => {
               <div className="md:col-span-6">
                 <p className="leading-relaxed text-muted-foreground">{line.desc}</p>
                 {i === 2 && (
-                  <a href="#oxlearning" className="link-inline mt-4">
+                  <a href="#educacion" className="link-inline mt-4">
                     {t("solutions.academyCta")} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                 )}

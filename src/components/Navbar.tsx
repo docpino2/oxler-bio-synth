@@ -13,6 +13,7 @@ const Navbar = () => {
     { label: t("nav.soluciones"), href: "#soluciones" },
     { label: t("nav.penta"), href: "#penta" },
     { label: t("nav.impacto"), href: "#impacto" },
+    { label: t("nav.educacion"), href: "#educacion" },
     { label: t("nav.equipo"), href: "#equipo" },
     { label: t("nav.contacto"), href: "#contacto" },
   ];
@@ -24,14 +25,14 @@ const Navbar = () => {
       <div className="container flex h-16 items-center justify-between gap-4">
         <a href="#inicio" className="flex min-w-0 items-center gap-3" aria-label="OxLER">
           <img src={oxlerLogo} alt="OxLER" className="h-8 w-auto shrink-0" />
-          <span className="hidden border-l border-border pl-3 text-xs font-medium leading-tight text-muted-foreground sm:block">
+          <span className="hidden border-l border-border pl-3 text-xs font-medium leading-tight text-muted-foreground sm:block lg:hidden xl:block">
             {t("nav.tagline")}
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label={t("nav.aria")}>
+        <nav className="hidden shrink-0 items-center gap-4 lg:flex xl:gap-5" aria-label={t("nav.aria")}>
           {navItems.map((item) => (
-            <a key={item.href} href={item.href} className="text-sm font-medium text-foreground/80 transition-colors hover:text-primary">
+            <a key={item.href} href={item.href} className="whitespace-nowrap text-sm font-medium text-foreground/80 transition-colors hover:text-primary">
               {item.label}
             </a>
           ))}

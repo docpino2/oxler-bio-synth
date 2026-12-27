@@ -7,6 +7,7 @@ export const CONTACT = {
   nit: "NIT 901.600.934-7",
   site: "https://oxler.ai/",
   academy: "https://www.oxlearning.com.co/",
+  educationHub: "https://oxlearninghub.live/",
   ascoSource: "https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.e13783",
 };
 
