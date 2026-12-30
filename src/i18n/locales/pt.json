@@ -213,6 +213,12 @@
       "research": "Pesquisa",
       "management": "Gestão"
     },
+    "members": {
+      "luisCarlosQuintero": {
+        "role": "Consultor",
+        "description": "Médico, Mestre em Bioética e especialista em IA"
+      }
+    },
     "note": "A equipe reúne pessoal próprio, consultores e assessores externos."
   },
   "allies": {

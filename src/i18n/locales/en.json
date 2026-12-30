@@ -213,6 +213,12 @@
       "research": "Research",
       "management": "Management"
     },
+    "members": {
+      "luisCarlosQuintero": {
+        "role": "Consultant",
+        "description": "Physician, Master's in Bioethics and AI expert"
+      }
+    },
     "note": "The team brings together in-house staff, consultants and external advisors."
   },
   "allies": {

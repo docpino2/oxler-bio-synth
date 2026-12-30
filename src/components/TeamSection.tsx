@@ -10,6 +10,7 @@ import fotoManuelGomez from "@/assets/foto-manuel-gomez.png";
 import fotoJuanPabloPino from "@/assets/foto-juan-pablo-pino.png";
 import fotoIvanTriana from "@/assets/foto-ivan-triana.jpeg";
 import fotoFelipeFigueroa from "@/assets/foto-felipe-figueroa.jpeg";
+import fotoLuisCarlosQuintero from "@/assets/foto-luis-carlos-quintero.jpg";
 import fotoAlejandroLeonAsset from "@/assets/foto-alejandro-leon.jpeg.asset.json";
 import fotoAndresRicoAsset from "@/assets/foto-andres-rico.jpeg.asset.json";
 
@@ -18,6 +19,8 @@ interface Member {
   role: string;
   description: string;
   photo: string;
+  /** When set, role and description come from team.members.<key> in the locale files. */
+  i18nKey?: string;
 }
 
 // People, portraits and roles are kept exactly as previously published; only the grouping is new.
@@ -35,6 +38,7 @@ const groups: { key: string; members: Member[] }[] = [
       { name: "Alejandro León Garrido-Lecca", role: "Consultor", description: "Médico Oncólogo · MBA · MSc Farmacoeconomía", photo: fotoAlejandroLeonAsset.url },
       { name: "Andrés Rico Carrillo", role: "Consultor", description: "Médico Internista · Experto en Modelos de Gestión e IA", photo: fotoAndresRicoAsset.url },
       { name: "Tatiana Sierra", role: "Consultora", description: "Enfermera Oncóloga · MSc en Gerencia de Salud", photo: fotoTatianaSierra },
+      { name: "Luis Carlos Quintero M.", role: "Consultor", description: "Médico, Magíster en Bioética y experto en IA", photo: fotoLuisCarlosQuintero, i18nKey: "luisCarlosQuintero" },
       { name: "Felipe Figueroa", role: "Asesor en Derecho de IA y Propiedad Intelectual", description: "Abogado · MSc Biociencias y Derecho · Especialista en PI", photo: fotoFelipeFigueroa },
     ],
   },
@@ -78,16 +82,20 @@ const TeamSection = () => {
             <div key={group.key} className="grid gap-6 border-b border-border py-8 lg:grid-cols-12 lg:gap-8">
               <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-primary lg:col-span-3 lg:pt-2">{t(`team.groups.${group.key}`)}</h3>
               <ul className="grid gap-x-8 gap-y-7 sm:grid-cols-2 lg:col-span-9">
-                {group.members.map((m) => (
+                {group.members.map((m) => {
+                  const role = m.i18nKey ? t(`team.members.${m.i18nKey}.role`) : m.role;
+                  const description = m.i18nKey ? t(`team.members.${m.i18nKey}.description`) : m.description;
+                  return (
                   <li key={m.name} className="flex items-start gap-4">
                     <img src={m.photo} alt={m.name} loading="lazy" className="h-20 w-20 shrink-0 rounded-full bg-muted object-cover object-top" />
                     <div className="min-w-0">
                       <p className="text-lg font-semibold leading-snug">{m.name}</p>
-                      <p className="mt-1 text-sm font-medium text-secondary">{m.role}</p>
-                      {m.description && <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{m.description}</p>}
+                      <p className="mt-1 text-sm font-medium text-secondary">{role}</p>
+                      {description && <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{description}</p>}
                     </div>
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </div>
           ))}
