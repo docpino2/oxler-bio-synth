@@ -127,14 +127,19 @@ describe("landing content rules", () => {
     expect(html).toContain('<link rel="apple-touch-icon" sizes="180x180" href="/oxler-apple-touch-icon-20270101.png" />');
     expect(html).toContain('<meta property="og:url" content="https://oxler.ai/" />');
     expect(html).toContain('<meta property="og:site_name" content="OxLER" />');
-    expect(html).toContain('<meta property="og:image" content="https://oxler.ai/oxler-social-20270101.png" />');
+    expect(html).toContain('<meta property="og:image" content="https://oxler.ai/oxler-social-penta-20270101.png" />');
     expect(html).toContain('<meta property="og:image:width" content="1200" />');
     expect(html).toContain('<meta property="og:image:height" content="630" />');
-    expect(html).toContain('<meta name="twitter:image" content="https://oxler.ai/oxler-social-20270101.png" />');
+    expect(html).toContain('<meta name="twitter:image" content="https://oxler.ai/oxler-social-penta-20270101.png" />');
+    expect(html).toContain('<meta property="og:image:alt" content="OxLER — IA nativa. Optimización y eficiencia con sentido humano." />');
+    expect(html).toContain('<meta name="twitter:image:alt" content="OxLER — IA nativa. Optimización y eficiencia con sentido humano." />');
     expect(html).not.toContain("?v=2027");
     expect(html).not.toContain("og-image.png");
 
-    const socialPng = readFileSync(resolve(process.cwd(), "public/oxler-social-20270101.png"));
+    const socialPng = readFileSync(resolve(process.cwd(), "public/oxler-social-penta-20270101.png"));
+    expect(createHash("sha256").update(socialPng).digest("hex")).toBe(
+      "bee0bbad7adb5caa7112d97807383bf4f0a47ed40a4b44d63394a6e1b6b110c3"
+    );
     // PNG IHDR width/height at bytes 16..24
     expect(socialPng.readUInt32BE(16)).toBe(1200);
     expect(socialPng.readUInt32BE(20)).toBe(630);
