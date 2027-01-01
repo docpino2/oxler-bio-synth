@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="oxler-grad" x1="12" y1="16" x2="52" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7259B" />
+      <stop offset="52%" stop-color="#B62BE0" />
+      <stop offset="100%" stop-color="#6054FA" />
+    </linearGradient>
+    <linearGradient id="oxler-edge" x1="14" y1="18" x2="50" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F556B4" />
+      <stop offset="100%" stop-color="#7D72FF" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0E1520" stroke="#283548" stroke-width="2" />
+  <g stroke="url(#oxler-edge)" stroke-width="3.6" stroke-linecap="round" fill="none" opacity="0.92">
+    <line x1="17.5" y1="31" x2="31" y2="16.5" />
+    <line x1="31" y1="16.5" x2="46.5" y2="25" />
+    <line x1="46.5" y1="25" x2="43.5" y2="44.5" />
+    <line x1="43.5" y1="44.5" x2="25" y2="47.5" />
+    <line x1="25" y1="47.5" x2="17.5" y2="31" />
+    <line x1="17.5" y1="31" x2="46.5" y2="25" opacity="0.55" />
+  </g>
+  <circle cx="17.5" cy="31" r="8" fill="#F7259B" />
+  <circle cx="31" cy="16.5" r="6" fill="#D528CC" />
+  <circle cx="46.5" cy="25" r="7.2" fill="#7D4CF6" />
+  <circle cx="43.5" cy="44.5" r="6.4" fill="#5D55FA" />
+  <circle cx="25" cy="47.5" r="5.5" fill="#CB23B8" />
+</svg>

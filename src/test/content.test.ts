@@ -118,4 +118,27 @@ describe("landing content rules", () => {
       expect(locale.solutions.portfolioAria).toMatch(/PDF/i);
     }
   });
+
+  it("wires versioned favicon assets and 1200x630 social metadata in static index.html", () => {
+    const html = readFileSync(resolve(process.cwd(), "index.html"), "utf8");
+    expect(html).toContain('<link rel="canonical" href="https://oxler.ai/" />');
+    expect(html).toContain('<link rel="icon" href="/oxler-icon-20270101.svg" type="image/svg+xml" />');
+    expect(html).toContain('<link rel="icon" href="/oxler-favicon-20270101.ico" sizes="any" />');
+    expect(html).toContain('<link rel="apple-touch-icon" sizes="180x180" href="/oxler-apple-touch-icon-20270101.png" />');
+    expect(html).toContain('<meta property="og:url" content="https://oxler.ai/" />');
+    expect(html).toContain('<meta property="og:site_name" content="OxLER" />');
+    expect(html).toContain('<meta property="og:image" content="https://oxler.ai/oxler-social-20270101.png" />');
+    expect(html).toContain('<meta property="og:image:width" content="1200" />');
+    expect(html).toContain('<meta property="og:image:height" content="630" />');
+    expect(html).toContain('<meta name="twitter:image" content="https://oxler.ai/oxler-social-20270101.png" />');
+    expect(html).not.toContain("?v=2027");
+    expect(html).not.toContain("og-image.png");
+
+    const socialPng = readFileSync(resolve(process.cwd(), "public/oxler-social-20270101.png"));
+    // PNG IHDR width/height at bytes 16..24
+    expect(socialPng.readUInt32BE(16)).toBe(1200);
+    expect(socialPng.readUInt32BE(20)).toBe(630);
+    const fallbackOg = readFileSync(resolve(process.cwd(), "public/og-image.png"));
+    expect(fallbackOg.equals(socialPng)).toBe(true);
+  });
 });
